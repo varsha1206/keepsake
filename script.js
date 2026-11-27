@@ -136,19 +136,7 @@ function renderGreekWord(day) {
 async function init() {
 
    renderJourneyEnded();
-    
 
-  const safeDay = Math.max(day, 1);
-  renderGreekWord(safeDay);
-
-  try {
-    const quotes = await loadQuotes();
-    const entry = quotes.find((q) => q.day === safeDay) || quotes[0];
-    renderDay(entry, safeDay);
-  } catch (err) {
-    setText("quoteText", "Today's letter couldn't be loaded — but you're still exactly where you're meant to be.");
-    console.error(err);
-  }
 }
 
 document.addEventListener("DOMContentLoaded", init);
