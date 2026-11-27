@@ -135,16 +135,8 @@ function renderGreekWord(day) {
 
 async function init() {
 
-  const day = getCurrentDay();
-
-  if (day < 1) {
-  renderNotStarted();
-  return;
-}
-  if (day > TOTAL_DAYS) {
-    renderJourneyEnded();
-    return;
-  }
+   renderJourneyEnded();
+    
 
   const safeDay = Math.max(day, 1);
   renderGreekWord(safeDay);
