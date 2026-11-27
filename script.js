@@ -10,7 +10,7 @@
 const START_DATE = "2026-09-22";
 
 /* Total length of the exchange. Day TOTAL_DAYS is the last day of letters. */
-const TOTAL_DAYS = 164;
+const TOTAL_DAYS = 50;
 
 /* ────────────────────────────────────────────────────────────────────────
    ✏️ 2. SPOTIFY PLAYLIST LINK
@@ -97,8 +97,7 @@ function renderJourneyEnded() {
   document.getElementById("endingCard").classList.remove("hidden");
   document.getElementById("endingCard").classList.add("fade-in");
 
-  setText("dayLabel", `Day ${TOTAL_DAYS} of ${TOTAL_DAYS}`);
-  setText("daySub", "the journey is complete");
+  setText("daySub", "Good Luck with everything <3");
   positionSun(TOTAL_DAYS);
 }
 
